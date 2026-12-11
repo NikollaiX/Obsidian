@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "IT/Сети.md",
+                "file": "Prüfungen/Frühjahr 2024.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Сети"
+              "title": "Frühjahr 2024"
             }
           }
         ],
@@ -194,7 +194,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 379.5
+    "width": 200,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -210,19 +211,28 @@
   },
   "active": "c97eddf7b53cc58f",
   "lastOpenFiles": [
-    "IT/Вайб-Кодинг.md",
     "Задачи.md",
+    "Prüfungen/Frühjahr 2024.md",
+    "Prüfungen",
+    "Unbenannt.md",
+    "Schule/CiSharp.md",
+    "Pasted image 20261116144833.png",
+    "Работа/Скоринг.md",
+    "Pasted image 20261109151421.png",
+    "Pasted image 20261109135316.png",
+    "Pasted image 20261109144000.png",
+    "Pasted image 20261109101509.png",
+    "Pasted image 20261109135327.png",
+    "IT/Сети.md",
+    "Schule/EUIT.md",
+    "IT/Вайб-Кодинг.md",
     "KI/Как работают Нейросети.md",
     "KI/Промтинг.md",
-    "Schule/EUIT.md",
     "Schule/WiSo.md",
-    "Работа/Скоринг.md",
     "Git/Команды learngitbranching.md",
     "Git/Основы learngitbranching.md",
     "IT/Cшарп.md",
     "IT/База.md",
-    "IT/Сети.md",
-    "Unbenannt.md",
     "Bilder/Pasted image 20260728155130.png",
     "Bilder/Pasted image 20260722162203.png",
     "Bilder/Pasted image 20260722160544.png",
@@ -230,13 +240,7 @@
     "English",
     "Работа/Unbenannt",
     "Работа",
-    "Bilder/Pasted image 20260714151433.png",
     "Bilder",
-    "Bilder/Pasted image 20260717150303.png",
-    "Bilder/Pasted image 20260717150115.png",
-    "Bilder/Pasted image 20260717145826.png",
-    "Bilder/Pasted image 20260717143127.png",
-    "Bilder/Pasted image 20260717143100.png",
     "Git/Основы 1.md",
     "IT/Git.md",
     "Git",
@@ -248,7 +252,6 @@
     "KI/Based",
     "IT",
     "KI",
-    "Willkommen.md",
-    "Schule"
+    "Willkommen.md"
   ]
 }
