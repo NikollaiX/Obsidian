@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Prüfungen/Frühjahr 2024.md",
+                "file": "Задачи.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Frühjahr 2024"
+              "title": "Задачи"
             }
           }
         ],
@@ -211,10 +211,10 @@
   },
   "active": "c97eddf7b53cc58f",
   "lastOpenFiles": [
+    "Prüfungen/Frühjahr 2024.md",
     "IT/Вайб-Кодинг.md",
     "IT/Сети.md",
     "IT/Cшарп.md",
-    "Prüfungen/Frühjahr 2024.md",
     "Задачи.md",
     "Prüfungen",
     "Unbenannt.md",
